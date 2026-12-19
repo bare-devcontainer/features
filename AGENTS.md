@@ -42,3 +42,6 @@ This repository publishes dev container features for use with the [Dev Container
   the minimum required mode per job: `read` when a job only restores
   caches, `write` when it also saves ones later runs restore.
 - Set `persist-credentials: false` on `actions/checkout`.
+- Pass explicit `permission-*` inputs to `actions/create-github-app-token`,
+  granting only what the job needs, so the token never inherits every
+  permission of the app installation.
