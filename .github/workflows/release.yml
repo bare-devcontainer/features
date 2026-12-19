@@ -51,6 +51,8 @@ jobs:
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ secrets.HOUSEKEEPER_CLIENT_ID }}
+          permission-contents: write
+          permission-pull-requests: write
 
       - name: Create PR for Documentation
         if: ${{ github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' }}
