@@ -18,7 +18,7 @@ env:
   # renovate: datasource=node-version depName=node
   NODE_VERSION: "26.15.1"
   # renovate: datasource=npm depName=@devcontainers/cli
-  DEVCONTAINER_CLI_VERSION: "0.92.0"
+  DEVCONTAINER_CLI_VERSION: "0.93.0"
 
 # The runner's default shell adds only -e, so an unset variable or a failure
 # mid-pipeline would otherwise pass silently.
